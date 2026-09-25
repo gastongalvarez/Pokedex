@@ -5,6 +5,7 @@ import SparkleIcon from "./SparkleIcon";
 import { TYPE_COLORS, TYPE_EMOJI, getWeaknesses } from "../data/typeChart";
 import pokemons from "../data/pokemon.json";
 import SpawnInfo from "./SpawnInfo"
+import EvoRequirements from "./EvoRequirements";
 
 const pokemonById = Object.fromEntries(pokemons.map((p) => [p.id, p]));
 
@@ -139,12 +140,14 @@ export default function PokemonCard({ pokemon, caught, shiny, onToggleCaught, on
       className={`poke-card ${caught ? "caught" : ""} ${shiny ? "shiny" : ""} ${expanded ? "expanded" : ""}`}
       style={{ "--type-color": color }}
     >
+
       <div className="card-header">
         <div className="card-header-id">
           <span className="poke-number">#{String(pokemon.id).padStart(3, "0")}</span>
           <div>
             {shiny && <div className="icon-animation">✨</div>}
             {caught && <div className="icon-animation"><PokeBall size={"1.2rem"} /></div>}
+            <EvoRequirements pokemon={pokemon} />
           </div>
         </div>
         <div className="type-badges">

@@ -872,3 +872,97 @@ button.stat-pill:hover {
   border: 1px solid;
   letter-spacing: 0.3px;
 }
+
+/* ── Evo Requirements ? button ───────────────────────────────────────────── */
+
+.evo-req-wrap {
+	position: relative;
+}
+
+.evo-req-btn {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1.5px solid #7050a0;
+  background: #2a1c3c;
+  color: #c0a0f0;
+  font-family: "Nunito", sans-serif;
+  font-weight: 900;
+  font-size: 0.7rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 1;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.evo-req-btn:hover {
+  background: #5a3090;
+  border-color: #c0a0f0;
+  color: #fff;
+}
+
+/* ── Tooltip ─────────────────────────────────────────────────────────────── */
+
+.evo-req-tooltip {
+  position: absolute;
+  top: 0;
+  right: 0;
+  min-width: 200px;
+  background: #2e1c3c;
+  border: 2px solid #5a3090;
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+	z-index: 20;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  /* Stays inside card stacking context — card needs position:relative and overflow:visible */
+}
+
+/* Override overflow on the card so this tooltip is visible */
+.poke-card {
+  overflow: visible;
+}
+
+.evo-req-title {
+  font-family: "Nunito", sans-serif;
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #7a5090;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #3e2450;
+}
+
+.evo-req-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.evo-req-to {
+  font-family: "Nunito", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #e0c8f0;
+  text-transform: capitalize;
+}
+
+.evo-req-desc {
+  font-family: "Nunito", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #a080c0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.evo-req-icon {
+  font-size: 0.75rem;
+}

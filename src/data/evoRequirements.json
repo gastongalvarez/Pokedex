@@ -1,0 +1,3384 @@
+{
+  "1": [
+    {
+      "to": "ivysaur",
+      "desc": "level 16+"
+    }
+  ],
+  "2": [
+    {
+      "to": "venusaur",
+      "desc": "level 32+"
+    }
+  ],
+  "4": [
+    {
+      "to": "charmeleon",
+      "desc": "level 16+"
+    }
+  ],
+  "5": [
+    {
+      "to": "charizard",
+      "desc": "level 36+"
+    }
+  ],
+  "7": [
+    {
+      "to": "wartortle",
+      "desc": "level 16+"
+    }
+  ],
+  "8": [
+    {
+      "to": "blastoise",
+      "desc": "level 36+"
+    }
+  ],
+  "10": [
+    {
+      "to": "metapod",
+      "desc": "level 7+"
+    }
+  ],
+  "11": [
+    {
+      "to": "butterfree",
+      "desc": "level 10+"
+    }
+  ],
+  "13": [
+    {
+      "to": "kakuna",
+      "desc": "level 7+"
+    }
+  ],
+  "14": [
+    {
+      "to": "beedrill",
+      "desc": "level 10+"
+    }
+  ],
+  "16": [
+    {
+      "to": "pidgeotto",
+      "desc": "level 18+"
+    }
+  ],
+  "17": [
+    {
+      "to": "pidgeot",
+      "desc": "level 36+"
+    }
+  ],
+  "19": [
+    {
+      "to": "raticate",
+      "desc": "level 20+"
+    }
+  ],
+  "21": [
+    {
+      "to": "fearow",
+      "desc": "level 20+"
+    }
+  ],
+  "23": [
+    {
+      "to": "arbok",
+      "desc": "level 22+"
+    }
+  ],
+  "25": [
+    {
+      "to": "raichu",
+      "desc": "use Thunder Stone, specific biome"
+    },
+    {
+      "to": "raichu",
+      "desc": "use Thunder Stone, in Pikachu Alolabiome, specific biome"
+    }
+  ],
+  "27": [
+    {
+      "to": "sandslash",
+      "desc": "level 22+"
+    }
+  ],
+  "29": [
+    {
+      "to": "nidorina",
+      "desc": "level 16+"
+    }
+  ],
+  "30": [
+    {
+      "to": "nidoqueen",
+      "desc": "use Moon Stone"
+    }
+  ],
+  "32": [
+    {
+      "to": "nidorino",
+      "desc": "level 16+"
+    }
+  ],
+  "33": [
+    {
+      "to": "nidoking",
+      "desc": "use Moon Stone"
+    }
+  ],
+  "35": [
+    {
+      "to": "clefable",
+      "desc": "use Moon Stone"
+    }
+  ],
+  "37": [
+    {
+      "to": "ninetales",
+      "desc": "use Fire Stone"
+    }
+  ],
+  "39": [
+    {
+      "to": "wigglytuff",
+      "desc": "use Moon Stone"
+    }
+  ],
+  "41": [
+    {
+      "to": "golbat",
+      "desc": "level 22+"
+    }
+  ],
+  "42": [
+    {
+      "to": "crobat",
+      "desc": "friendship 160+"
+    }
+  ],
+  "43": [
+    {
+      "to": "gloom",
+      "desc": "level 21+"
+    }
+  ],
+  "44": [
+    {
+      "to": "vileplume",
+      "desc": "use Leaf Stone"
+    },
+    {
+      "to": "bellossom",
+      "desc": "use Sun Stone"
+    }
+  ],
+  "46": [
+    {
+      "to": "parasect",
+      "desc": "level 24+"
+    }
+  ],
+  "48": [
+    {
+      "to": "venomoth",
+      "desc": "level 31+"
+    }
+  ],
+  "50": [
+    {
+      "to": "dugtrio",
+      "desc": "level 26+"
+    }
+  ],
+  "52": [
+    {
+      "to": "persian",
+      "desc": "level 28+"
+    }
+  ],
+  "54": [
+    {
+      "to": "golduck",
+      "desc": "level 33+"
+    }
+  ],
+  "56": [
+    {
+      "to": "primeape",
+      "desc": "level 28+"
+    }
+  ],
+  "57": [
+    {
+      "to": "annihilape",
+      "desc": "use ragefist 20×"
+    }
+  ],
+  "58": [
+    {
+      "to": "arcanine",
+      "desc": "use Fire Stone"
+    }
+  ],
+  "60": [
+    {
+      "to": "poliwhirl",
+      "desc": "level 25+"
+    }
+  ],
+  "61": [
+    {
+      "to": "poliwrath",
+      "desc": "use Water Stone"
+    },
+    {
+      "to": "politoed",
+      "desc": "trade, holding Kings Rock"
+    }
+  ],
+  "63": [
+    {
+      "to": "kadabra",
+      "desc": "level 16+"
+    }
+  ],
+  "64": [
+    {
+      "to": "alakazam",
+      "desc": "trade"
+    }
+  ],
+  "66": [
+    {
+      "to": "machoke",
+      "desc": "level 28+"
+    }
+  ],
+  "67": [
+    {
+      "to": "machamp",
+      "desc": "trade"
+    }
+  ],
+  "69": [
+    {
+      "to": "weepinbell",
+      "desc": "level 21+"
+    }
+  ],
+  "70": [
+    {
+      "to": "victreebel",
+      "desc": "use Leaf Stone"
+    }
+  ],
+  "72": [
+    {
+      "to": "tentacruel",
+      "desc": "level 30+"
+    }
+  ],
+  "74": [
+    {
+      "to": "graveler",
+      "desc": "level 25+"
+    }
+  ],
+  "75": [
+    {
+      "to": "golem",
+      "desc": "trade"
+    }
+  ],
+  "77": [
+    {
+      "to": "rapidash",
+      "desc": "level 40+"
+    }
+  ],
+  "79": [
+    {
+      "to": "slowbro",
+      "desc": "level 37+"
+    },
+    {
+      "to": "slowking",
+      "desc": "trade, holding Kings Rock"
+    }
+  ],
+  "81": [
+    {
+      "to": "magneton",
+      "desc": "level 30+"
+    }
+  ],
+  "82": [
+    {
+      "to": "magnezone",
+      "desc": "use Thunder Stone"
+    }
+  ],
+  "84": [
+    {
+      "to": "dodrio",
+      "desc": "level 31+"
+    }
+  ],
+  "86": [
+    {
+      "to": "dewgong",
+      "desc": "level 34+"
+    }
+  ],
+  "88": [
+    {
+      "to": "muk",
+      "desc": "level 38+"
+    }
+  ],
+  "90": [
+    {
+      "to": "cloyster",
+      "desc": "use Water Stone"
+    }
+  ],
+  "92": [
+    {
+      "to": "haunter",
+      "desc": "level 25+"
+    }
+  ],
+  "93": [
+    {
+      "to": "gengar",
+      "desc": "trade"
+    }
+  ],
+  "95": [
+    {
+      "to": "steelix",
+      "desc": "trade, holding Metal Coat"
+    }
+  ],
+  "96": [
+    {
+      "to": "hypno",
+      "desc": "level 26+"
+    }
+  ],
+  "98": [
+    {
+      "to": "kingler",
+      "desc": "level 28+"
+    }
+  ],
+  "100": [
+    {
+      "to": "electrode",
+      "desc": "level 30+"
+    }
+  ],
+  "102": [
+    {
+      "to": "exeggutor",
+      "desc": "use Leaf Stone"
+    },
+    {
+      "to": "exeggutor",
+      "desc": "use Leaf Stone, in Exeggcute Alolabiome"
+    }
+  ],
+  "104": [
+    {
+      "to": "marowak",
+      "desc": "level 28+, specific biome, specific biome"
+    },
+    {
+      "to": "marowak",
+      "desc": "level 28+, during night, in Cubone Alolabiome, specific biome, specific biome"
+    },
+    {
+      "to": "marowak",
+      "desc": "level 28+, specific biome, in Is Nether"
+    }
+  ],
+  "108": [
+    {
+      "to": "lickilicky",
+      "desc": "knows rollout"
+    }
+  ],
+  "109": [
+    {
+      "to": "weezing",
+      "desc": "level 35+"
+    },
+    {
+      "to": "weezing",
+      "desc": "level 35+, in Koffing Galarbiome"
+    }
+  ],
+  "111": [
+    {
+      "to": "rhydon",
+      "desc": "level 42+"
+    }
+  ],
+  "112": [
+    {
+      "to": "rhyperior",
+      "desc": "trade, holding Protector"
+    }
+  ],
+  "113": [
+    {
+      "to": "blissey",
+      "desc": "friendship 160+"
+    }
+  ],
+  "114": [
+    {
+      "to": "tangrowth",
+      "desc": "knows ancientpower"
+    }
+  ],
+  "116": [
+    {
+      "to": "seadra",
+      "desc": "level 32+"
+    }
+  ],
+  "117": [
+    {
+      "to": "kingdra",
+      "desc": "trade, holding Dragon Scale"
+    }
+  ],
+  "118": [
+    {
+      "to": "seaking",
+      "desc": "level 33+"
+    }
+  ],
+  "120": [
+    {
+      "to": "starmie",
+      "desc": "use Water Stone"
+    }
+  ],
+  "123": [
+    {
+      "to": "scizor",
+      "desc": "trade, holding Metal Coat"
+    },
+    {
+      "to": "kleavor",
+      "desc": "use Black Augurite"
+    }
+  ],
+  "125": [
+    {
+      "to": "electivire",
+      "desc": "trade, holding Electirizer"
+    }
+  ],
+  "126": [
+    {
+      "to": "magmortar",
+      "desc": "trade, holding Magmarizer"
+    }
+  ],
+  "129": [
+    {
+      "to": "gyarados",
+      "desc": "level 20+"
+    }
+  ],
+  "133": [
+    {
+      "to": "jolteon",
+      "desc": "use Thunder Stone"
+    },
+    {
+      "to": "vaporeon",
+      "desc": "use Water Stone"
+    },
+    {
+      "to": "flareon",
+      "desc": "use Fire Stone"
+    },
+    {
+      "to": "espeon",
+      "desc": "friendship 160+, during day"
+    },
+    {
+      "to": "umbreon",
+      "desc": "friendship 160+, during night"
+    },
+    {
+      "to": "sylveon",
+      "desc": "friendship 160+, knows a fairy move"
+    },
+    {
+      "to": "leafeon",
+      "desc": "use Leaf Stone"
+    },
+    {
+      "to": "glaceon",
+      "desc": "use Ice Stone"
+    }
+  ],
+  "137": [
+    {
+      "to": "porygon2",
+      "desc": "trade, holding Upgrade"
+    }
+  ],
+  "138": [
+    {
+      "to": "omastar",
+      "desc": "level 40+"
+    }
+  ],
+  "140": [
+    {
+      "to": "kabutops",
+      "desc": "level 40+"
+    }
+  ],
+  "147": [
+    {
+      "to": "dragonair",
+      "desc": "level 30+"
+    }
+  ],
+  "148": [
+    {
+      "to": "dragonite",
+      "desc": "level 55+"
+    }
+  ],
+  "152": [
+    {
+      "to": "bayleef",
+      "desc": "level 16+"
+    }
+  ],
+  "153": [
+    {
+      "to": "meganium",
+      "desc": "level 32+"
+    }
+  ],
+  "155": [
+    {
+      "to": "quilava",
+      "desc": "level 14+"
+    }
+  ],
+  "156": [
+    {
+      "to": "typhlosion",
+      "desc": "level 36+"
+    },
+    {
+      "to": "typhlosion",
+      "desc": "level 36+, in Quilava Hisuibiome"
+    }
+  ],
+  "158": [
+    {
+      "to": "croconaw",
+      "desc": "level 18+"
+    }
+  ],
+  "159": [
+    {
+      "to": "feraligatr",
+      "desc": "level 30+"
+    }
+  ],
+  "161": [
+    {
+      "to": "furret",
+      "desc": "level 15+"
+    }
+  ],
+  "163": [
+    {
+      "to": "noctowl",
+      "desc": "level 20+"
+    }
+  ],
+  "165": [
+    {
+      "to": "ledian",
+      "desc": "level 18+"
+    }
+  ],
+  "167": [
+    {
+      "to": "ariados",
+      "desc": "level 22+"
+    }
+  ],
+  "170": [
+    {
+      "to": "lanturn",
+      "desc": "level 27+"
+    }
+  ],
+  "172": [
+    {
+      "to": "pikachu",
+      "desc": "friendship 160+"
+    }
+  ],
+  "173": [
+    {
+      "to": "clefairy",
+      "desc": "friendship 160+"
+    }
+  ],
+  "174": [
+    {
+      "to": "jigglypuff",
+      "desc": "friendship 160+"
+    }
+  ],
+  "175": [
+    {
+      "to": "togetic",
+      "desc": "friendship 160+"
+    }
+  ],
+  "176": [
+    {
+      "to": "togekiss",
+      "desc": "use Shiny Stone"
+    }
+  ],
+  "177": [
+    {
+      "to": "xatu",
+      "desc": "level 25+"
+    }
+  ],
+  "179": [
+    {
+      "to": "flaaffy",
+      "desc": "level 15+"
+    }
+  ],
+  "180": [
+    {
+      "to": "ampharos",
+      "desc": "level 30+"
+    }
+  ],
+  "183": [
+    {
+      "to": "azumarill",
+      "desc": "level 18+"
+    }
+  ],
+  "187": [
+    {
+      "to": "skiploom",
+      "desc": "level 18+"
+    }
+  ],
+  "188": [
+    {
+      "to": "jumpluff",
+      "desc": "level 27+"
+    }
+  ],
+  "190": [
+    {
+      "to": "ambipom",
+      "desc": "knows doublehit"
+    }
+  ],
+  "191": [
+    {
+      "to": "sunflora",
+      "desc": "use Sun Stone"
+    }
+  ],
+  "193": [
+    {
+      "to": "yanmega",
+      "desc": "knows ancientpower"
+    }
+  ],
+  "194": [
+    {
+      "to": "quagsire",
+      "desc": "level 20+"
+    }
+  ],
+  "198": [
+    {
+      "to": "honchkrow",
+      "desc": "use Dusk Stone"
+    }
+  ],
+  "200": [
+    {
+      "to": "mismagius",
+      "desc": "use Dusk Stone"
+    }
+  ],
+  "203": [
+    {
+      "to": "farigiraf",
+      "desc": "knows twinbeam"
+    }
+  ],
+  "204": [
+    {
+      "to": "forretress",
+      "desc": "level 31+"
+    }
+  ],
+  "206": [
+    {
+      "to": "dudunsparce",
+      "desc": "knows hyperdrill"
+    }
+  ],
+  "207": [
+    {
+      "to": "gliscor",
+      "desc": "holding Razor Fang, during night"
+    }
+  ],
+  "209": [
+    {
+      "to": "granbull",
+      "desc": "level 23+"
+    }
+  ],
+  "215": [
+    {
+      "to": "weavile",
+      "desc": "holding Razor Claw, during night"
+    }
+  ],
+  "216": [
+    {
+      "to": "ursaring",
+      "desc": "level 30+"
+    }
+  ],
+  "217": [
+    {
+      "to": "ursaluna",
+      "desc": "use Peat Block, moon phase FULL_MOON, during night"
+    }
+  ],
+  "218": [
+    {
+      "to": "magcargo",
+      "desc": "level 38+"
+    }
+  ],
+  "220": [
+    {
+      "to": "piloswine",
+      "desc": "level 33+"
+    }
+  ],
+  "221": [
+    {
+      "to": "mamoswine",
+      "desc": "knows ancientpower"
+    }
+  ],
+  "223": [
+    {
+      "to": "octillery",
+      "desc": "level 25+"
+    }
+  ],
+  "228": [
+    {
+      "to": "houndoom",
+      "desc": "level 24+"
+    }
+  ],
+  "231": [
+    {
+      "to": "donphan",
+      "desc": "level 25+"
+    }
+  ],
+  "233": [
+    {
+      "to": "porygonz",
+      "desc": "trade, holding Dubious Disc"
+    }
+  ],
+  "234": [
+    {
+      "to": "wyrdeer",
+      "desc": "knows psyshieldbash"
+    }
+  ],
+  "236": [
+    {
+      "to": "hitmonchan",
+      "desc": "level 20+, stat compare"
+    },
+    {
+      "to": "hitmonlee",
+      "desc": "level 20+, stat compare"
+    },
+    {
+      "to": "hitmontop",
+      "desc": "level 20+, stat equal"
+    }
+  ],
+  "238": [
+    {
+      "to": "jynx",
+      "desc": "level 30+"
+    }
+  ],
+  "239": [
+    {
+      "to": "electabuzz",
+      "desc": "level 30+"
+    }
+  ],
+  "240": [
+    {
+      "to": "magmar",
+      "desc": "level 30+"
+    }
+  ],
+  "246": [
+    {
+      "to": "pupitar",
+      "desc": "level 30+"
+    }
+  ],
+  "247": [
+    {
+      "to": "tyranitar",
+      "desc": "level 55+"
+    }
+  ],
+  "252": [
+    {
+      "to": "grovyle",
+      "desc": "level 16+"
+    }
+  ],
+  "253": [
+    {
+      "to": "sceptile",
+      "desc": "level 36+"
+    }
+  ],
+  "255": [
+    {
+      "to": "combusken",
+      "desc": "level 16+"
+    }
+  ],
+  "256": [
+    {
+      "to": "blaziken",
+      "desc": "level 36+"
+    }
+  ],
+  "258": [
+    {
+      "to": "marshtomp",
+      "desc": "level 16+"
+    }
+  ],
+  "259": [
+    {
+      "to": "swampert",
+      "desc": "level 36+"
+    }
+  ],
+  "261": [
+    {
+      "to": "mightyena",
+      "desc": "level 18+"
+    }
+  ],
+  "263": [
+    {
+      "to": "linoone",
+      "desc": "level 20+"
+    }
+  ],
+  "265": [
+    {
+      "to": "silcoon",
+      "desc": "level 7+, wurmple cocoon species=silcoon"
+    },
+    {
+      "to": "cascoon",
+      "desc": "level 7+, wurmple cocoon species=cascoon"
+    }
+  ],
+  "266": [
+    {
+      "to": "beautifly",
+      "desc": "level 10+"
+    }
+  ],
+  "268": [
+    {
+      "to": "dustox",
+      "desc": "level 10+"
+    }
+  ],
+  "270": [
+    {
+      "to": "lombre",
+      "desc": "level 14+"
+    }
+  ],
+  "271": [
+    {
+      "to": "ludicolo",
+      "desc": "use Water Stone"
+    }
+  ],
+  "273": [
+    {
+      "to": "nuzleaf",
+      "desc": "level 14+"
+    }
+  ],
+  "274": [
+    {
+      "to": "shiftry",
+      "desc": "use Leaf Stone"
+    }
+  ],
+  "276": [
+    {
+      "to": "swellow",
+      "desc": "level 22+"
+    }
+  ],
+  "278": [
+    {
+      "to": "pelipper",
+      "desc": "level 25+"
+    }
+  ],
+  "280": [
+    {
+      "to": "kirlia",
+      "desc": "level 20+"
+    }
+  ],
+  "281": [
+    {
+      "to": "gardevoir",
+      "desc": "level 30+"
+    },
+    {
+      "to": "gallade",
+      "desc": "use Dawn Stone, gender=male"
+    }
+  ],
+  "283": [
+    {
+      "to": "masquerain",
+      "desc": "level 22+"
+    }
+  ],
+  "285": [
+    {
+      "to": "breloom",
+      "desc": "level 23+"
+    }
+  ],
+  "287": [
+    {
+      "to": "vigoroth",
+      "desc": "level 18+"
+    }
+  ],
+  "288": [
+    {
+      "to": "slaking",
+      "desc": "level 36+"
+    }
+  ],
+  "290": [
+    {
+      "to": "ninjask",
+      "desc": "level 20+"
+    }
+  ],
+  "293": [
+    {
+      "to": "loudred",
+      "desc": "level 20+"
+    }
+  ],
+  "294": [
+    {
+      "to": "exploud",
+      "desc": "level 40+"
+    }
+  ],
+  "296": [
+    {
+      "to": "hariyama",
+      "desc": "level 24+"
+    }
+  ],
+  "298": [
+    {
+      "to": "marill",
+      "desc": "friendship 160+"
+    }
+  ],
+  "299": [
+    {
+      "to": "probopass",
+      "desc": "use Thunder Stone"
+    }
+  ],
+  "300": [
+    {
+      "to": "delcatty",
+      "desc": "use Moon Stone"
+    }
+  ],
+  "304": [
+    {
+      "to": "lairon",
+      "desc": "level 32+"
+    }
+  ],
+  "305": [
+    {
+      "to": "aggron",
+      "desc": "level 42+"
+    }
+  ],
+  "307": [
+    {
+      "to": "medicham",
+      "desc": "level 37+"
+    }
+  ],
+  "309": [
+    {
+      "to": "manectric",
+      "desc": "level 26+"
+    }
+  ],
+  "315": [
+    {
+      "to": "roserade",
+      "desc": "use Shiny Stone"
+    }
+  ],
+  "316": [
+    {
+      "to": "swalot",
+      "desc": "level 26+"
+    }
+  ],
+  "318": [
+    {
+      "to": "sharpedo",
+      "desc": "level 30+"
+    }
+  ],
+  "320": [
+    {
+      "to": "wailord",
+      "desc": "level 40+"
+    }
+  ],
+  "322": [
+    {
+      "to": "camerupt",
+      "desc": "level 33+"
+    }
+  ],
+  "325": [
+    {
+      "to": "grumpig",
+      "desc": "level 32+"
+    }
+  ],
+  "328": [
+    {
+      "to": "vibrava",
+      "desc": "level 35+"
+    }
+  ],
+  "329": [
+    {
+      "to": "flygon",
+      "desc": "level 45+"
+    }
+  ],
+  "331": [
+    {
+      "to": "cacturne",
+      "desc": "level 32+"
+    }
+  ],
+  "333": [
+    {
+      "to": "altaria",
+      "desc": "level 35+"
+    }
+  ],
+  "339": [
+    {
+      "to": "whiscash",
+      "desc": "level 30+"
+    }
+  ],
+  "341": [
+    {
+      "to": "crawdaunt",
+      "desc": "level 30+"
+    }
+  ],
+  "343": [
+    {
+      "to": "claydol",
+      "desc": "level 36+"
+    }
+  ],
+  "345": [
+    {
+      "to": "cradily",
+      "desc": "level 40+"
+    }
+  ],
+  "347": [
+    {
+      "to": "armaldo",
+      "desc": "level 40+"
+    }
+  ],
+  "349": [
+    {
+      "to": "milotic",
+      "desc": "trade, holding Prism Scale"
+    }
+  ],
+  "353": [
+    {
+      "to": "banette",
+      "desc": "level 37+"
+    }
+  ],
+  "355": [
+    {
+      "to": "dusclops",
+      "desc": "level 37+"
+    }
+  ],
+  "356": [
+    {
+      "to": "dusknoir",
+      "desc": "trade, holding Reaper Cloth"
+    }
+  ],
+  "360": [
+    {
+      "to": "wobbuffet",
+      "desc": "level 15+"
+    }
+  ],
+  "361": [
+    {
+      "to": "glalie",
+      "desc": "level 42+"
+    },
+    {
+      "to": "froslass",
+      "desc": "use Dawn Stone, gender=female"
+    }
+  ],
+  "363": [
+    {
+      "to": "sealeo",
+      "desc": "level 32+"
+    }
+  ],
+  "364": [
+    {
+      "to": "walrein",
+      "desc": "level 44+"
+    }
+  ],
+  "366": [
+    {
+      "to": "huntail",
+      "desc": "trade, holding Deep Sea Tooth"
+    },
+    {
+      "to": "gorebyss",
+      "desc": "trade, holding Deep Sea Scale"
+    }
+  ],
+  "371": [
+    {
+      "to": "shelgon",
+      "desc": "level 30+"
+    }
+  ],
+  "372": [
+    {
+      "to": "salamence",
+      "desc": "level 50+"
+    }
+  ],
+  "374": [
+    {
+      "to": "metang",
+      "desc": "level 20+"
+    }
+  ],
+  "375": [
+    {
+      "to": "metagross",
+      "desc": "level 45+"
+    }
+  ],
+  "387": [
+    {
+      "to": "grotle",
+      "desc": "level 18+"
+    }
+  ],
+  "388": [
+    {
+      "to": "torterra",
+      "desc": "level 32+"
+    },
+    {
+      "to": "torterra",
+      "desc": "level 32+, holding Oak Sapling"
+    },
+    {
+      "to": "torterra",
+      "desc": "level 32+, specific biome, holding Oak Sapling"
+    },
+    {
+      "to": "torterra",
+      "desc": "level 32+, holding Birch Sapling"
+    },
+    {
+      "to": "torterra",
+      "desc": "level 32+, holding Dark Oak Sapling"
+    },
+    {
+      "to": "torterra",
+      "desc": "level 32+, holding Acacia Sapling"
+    },
+    {
+      "to": "torterra",
+      "desc": "level 32+, holding Azalea Tree"
+    },
+    {
+      "to": "torterra",
+      "desc": "level 32+, holding Jungle Sapling"
+    },
+    {
+      "to": "torterra",
+      "desc": "level 32+, holding Spruce Sapling"
+    },
+    {
+      "to": "torterra",
+      "desc": "level 32+, holding Mangrove Propagule"
+    },
+    {
+      "to": "torterra",
+      "desc": "level 32+, holding Cherry Sapling"
+    }
+  ],
+  "390": [
+    {
+      "to": "monferno",
+      "desc": "level 14+"
+    }
+  ],
+  "391": [
+    {
+      "to": "infernape",
+      "desc": "level 36+"
+    }
+  ],
+  "393": [
+    {
+      "to": "prinplup",
+      "desc": "level 16+"
+    }
+  ],
+  "394": [
+    {
+      "to": "empoleon",
+      "desc": "level 36+"
+    }
+  ],
+  "396": [
+    {
+      "to": "staravia",
+      "desc": "level 14+"
+    }
+  ],
+  "397": [
+    {
+      "to": "staraptor",
+      "desc": "level 34+"
+    }
+  ],
+  "399": [
+    {
+      "to": "bibarel",
+      "desc": "level 15+"
+    }
+  ],
+  "401": [
+    {
+      "to": "kricketune",
+      "desc": "level 10+"
+    }
+  ],
+  "403": [
+    {
+      "to": "luxio",
+      "desc": "level 15+"
+    }
+  ],
+  "404": [
+    {
+      "to": "luxray",
+      "desc": "level 30+"
+    }
+  ],
+  "406": [
+    {
+      "to": "roselia",
+      "desc": "friendship 160+, during day"
+    }
+  ],
+  "408": [
+    {
+      "to": "rampardos",
+      "desc": "level 30+"
+    }
+  ],
+  "410": [
+    {
+      "to": "bastiodon",
+      "desc": "level 30+"
+    }
+  ],
+  "412": [
+    {
+      "to": "wormadam",
+      "desc": "level 20+, gender=female"
+    },
+    {
+      "to": "mothim",
+      "desc": "level 20+, gender=male"
+    }
+  ],
+  "415": [
+    {
+      "to": "vespiquen",
+      "desc": "level 21+, gender=female"
+    }
+  ],
+  "418": [
+    {
+      "to": "floatzel",
+      "desc": "level 26+"
+    }
+  ],
+  "420": [
+    {
+      "to": "cherrim",
+      "desc": "level 25+"
+    }
+  ],
+  "422": [
+    {
+      "to": "gastrodon",
+      "desc": "level 30+"
+    }
+  ],
+  "425": [
+    {
+      "to": "drifblim",
+      "desc": "level 28+"
+    }
+  ],
+  "427": [
+    {
+      "to": "lopunny",
+      "desc": "friendship 160+"
+    }
+  ],
+  "431": [
+    {
+      "to": "purugly",
+      "desc": "level 38+"
+    }
+  ],
+  "433": [
+    {
+      "to": "chimecho",
+      "desc": "friendship 160+, during night"
+    }
+  ],
+  "434": [
+    {
+      "to": "skuntank",
+      "desc": "level 34+"
+    }
+  ],
+  "436": [
+    {
+      "to": "bronzong",
+      "desc": "level 33+"
+    }
+  ],
+  "438": [
+    {
+      "to": "sudowoodo",
+      "desc": "knows mimic"
+    }
+  ],
+  "439": [
+    {
+      "to": "mrmime",
+      "desc": "knows mimic"
+    },
+    {
+      "to": "mrmime",
+      "desc": "knows mimic, in Mimejr Galarbiome"
+    }
+  ],
+  "440": [
+    {
+      "to": "chansey",
+      "desc": "holding Oval Stone, during day"
+    }
+  ],
+  "443": [
+    {
+      "to": "gabite",
+      "desc": "level 24+"
+    }
+  ],
+  "444": [
+    {
+      "to": "garchomp",
+      "desc": "level 48+"
+    }
+  ],
+  "446": [
+    {
+      "to": "snorlax",
+      "desc": "friendship 160+"
+    }
+  ],
+  "447": [
+    {
+      "to": "lucario",
+      "desc": "friendship 160+, during day"
+    }
+  ],
+  "449": [
+    {
+      "to": "hippowdon",
+      "desc": "level 34+"
+    }
+  ],
+  "451": [
+    {
+      "to": "drapion",
+      "desc": "level 40+"
+    }
+  ],
+  "453": [
+    {
+      "to": "toxicroak",
+      "desc": "level 37+"
+    }
+  ],
+  "456": [
+    {
+      "to": "lumineon",
+      "desc": "level 31+"
+    }
+  ],
+  "458": [
+    {
+      "to": "mantine",
+      "desc": "Remoraid in party"
+    }
+  ],
+  "459": [
+    {
+      "to": "abomasnow",
+      "desc": "level 40+"
+    }
+  ],
+  "495": [
+    {
+      "to": "servine",
+      "desc": "level 17+"
+    }
+  ],
+  "496": [
+    {
+      "to": "serperior",
+      "desc": "level 36+"
+    }
+  ],
+  "498": [
+    {
+      "to": "pignite",
+      "desc": "level 17+"
+    }
+  ],
+  "499": [
+    {
+      "to": "emboar",
+      "desc": "level 36+"
+    }
+  ],
+  "501": [
+    {
+      "to": "dewott",
+      "desc": "level 17+"
+    }
+  ],
+  "502": [
+    {
+      "to": "samurott",
+      "desc": "level 36+"
+    },
+    {
+      "to": "samurott",
+      "desc": "level 36+, in Dewott Hisuibiome"
+    }
+  ],
+  "504": [
+    {
+      "to": "watchog",
+      "desc": "level 20+"
+    }
+  ],
+  "506": [
+    {
+      "to": "herdier",
+      "desc": "level 16+"
+    }
+  ],
+  "507": [
+    {
+      "to": "stoutland",
+      "desc": "level 32+"
+    }
+  ],
+  "509": [
+    {
+      "to": "liepard",
+      "desc": "level 20+"
+    }
+  ],
+  "511": [
+    {
+      "to": "simisage",
+      "desc": "use Leaf Stone"
+    }
+  ],
+  "513": [
+    {
+      "to": "simisear",
+      "desc": "use Fire Stone"
+    }
+  ],
+  "515": [
+    {
+      "to": "simipour",
+      "desc": "use Water Stone"
+    }
+  ],
+  "517": [
+    {
+      "to": "musharna",
+      "desc": "use Moon Stone"
+    }
+  ],
+  "519": [
+    {
+      "to": "tranquill",
+      "desc": "level 21+"
+    }
+  ],
+  "520": [
+    {
+      "to": "unfezant",
+      "desc": "level 32+"
+    }
+  ],
+  "522": [
+    {
+      "to": "zebstrika",
+      "desc": "level 27+"
+    }
+  ],
+  "524": [
+    {
+      "to": "boldore",
+      "desc": "level 25+"
+    }
+  ],
+  "525": [
+    {
+      "to": "gigalith",
+      "desc": "trade"
+    }
+  ],
+  "527": [
+    {
+      "to": "swoobat",
+      "desc": "friendship 160+"
+    }
+  ],
+  "529": [
+    {
+      "to": "excadrill",
+      "desc": "level 31+"
+    }
+  ],
+  "532": [
+    {
+      "to": "gurdurr",
+      "desc": "level 25+"
+    }
+  ],
+  "533": [
+    {
+      "to": "conkeldurr",
+      "desc": "trade"
+    }
+  ],
+  "535": [
+    {
+      "to": "palpitoad",
+      "desc": "level 25+"
+    }
+  ],
+  "536": [
+    {
+      "to": "seismitoad",
+      "desc": "level 36+"
+    }
+  ],
+  "540": [
+    {
+      "to": "swadloon",
+      "desc": "level 20+"
+    }
+  ],
+  "541": [
+    {
+      "to": "leavanny",
+      "desc": "friendship 160+"
+    }
+  ],
+  "543": [
+    {
+      "to": "whirlipede",
+      "desc": "level 22+"
+    }
+  ],
+  "544": [
+    {
+      "to": "scolipede",
+      "desc": "level 30+"
+    }
+  ],
+  "546": [
+    {
+      "to": "whimsicott",
+      "desc": "use Sun Stone"
+    }
+  ],
+  "548": [
+    {
+      "to": "lilligant",
+      "desc": "use Sun Stone, in Petilil Hisuibiome"
+    },
+    {
+      "to": "lilligant",
+      "desc": "use Sun Stone"
+    }
+  ],
+  "551": [
+    {
+      "to": "krokorok",
+      "desc": "level 29+"
+    }
+  ],
+  "552": [
+    {
+      "to": "krookodile",
+      "desc": "level 40+"
+    }
+  ],
+  "554": [
+    {
+      "to": "darmanitan",
+      "desc": "level 35+"
+    }
+  ],
+  "557": [
+    {
+      "to": "crustle",
+      "desc": "level 34+"
+    }
+  ],
+  "559": [
+    {
+      "to": "scrafty",
+      "desc": "level 39+"
+    }
+  ],
+  "562": [
+    {
+      "to": "cofagrigus",
+      "desc": "level 34+"
+    }
+  ],
+  "564": [
+    {
+      "to": "carracosta",
+      "desc": "level 37+"
+    }
+  ],
+  "566": [
+    {
+      "to": "archeops",
+      "desc": "level 37+"
+    }
+  ],
+  "568": [
+    {
+      "to": "garbodor",
+      "desc": "level 36+"
+    }
+  ],
+  "570": [
+    {
+      "to": "zoroark",
+      "desc": "level 30+"
+    }
+  ],
+  "572": [
+    {
+      "to": "cinccino",
+      "desc": "use Shiny Stone"
+    }
+  ],
+  "574": [
+    {
+      "to": "gothorita",
+      "desc": "level 32+"
+    }
+  ],
+  "575": [
+    {
+      "to": "gothitelle",
+      "desc": "level 41+"
+    }
+  ],
+  "577": [
+    {
+      "to": "duosion",
+      "desc": "level 32+"
+    }
+  ],
+  "578": [
+    {
+      "to": "reuniclus",
+      "desc": "level 41+"
+    }
+  ],
+  "580": [
+    {
+      "to": "swanna",
+      "desc": "level 35+"
+    }
+  ],
+  "582": [
+    {
+      "to": "vanillish",
+      "desc": "level 35+"
+    }
+  ],
+  "583": [
+    {
+      "to": "vanilluxe",
+      "desc": "level 47+"
+    }
+  ],
+  "585": [
+    {
+      "to": "sawsbuck",
+      "desc": "level 34+"
+    }
+  ],
+  "588": [
+    {
+      "to": "escavalier",
+      "desc": "trade"
+    },
+    {
+      "to": "escavalier",
+      "desc": "use Shell Helmet"
+    }
+  ],
+  "590": [
+    {
+      "to": "amoonguss",
+      "desc": "level 39+"
+    }
+  ],
+  "592": [
+    {
+      "to": "jellicent",
+      "desc": "level 40+"
+    }
+  ],
+  "595": [
+    {
+      "to": "galvantula",
+      "desc": "level 36+"
+    }
+  ],
+  "597": [
+    {
+      "to": "ferrothorn",
+      "desc": "level 40+"
+    }
+  ],
+  "599": [
+    {
+      "to": "klang",
+      "desc": "level 38+"
+    }
+  ],
+  "600": [
+    {
+      "to": "klinklang",
+      "desc": "level 49+"
+    }
+  ],
+  "602": [
+    {
+      "to": "eelektrik",
+      "desc": "level 39+"
+    }
+  ],
+  "603": [
+    {
+      "to": "eelektross",
+      "desc": "use Thunder Stone"
+    }
+  ],
+  "605": [
+    {
+      "to": "beheeyem",
+      "desc": "level 42+"
+    }
+  ],
+  "607": [
+    {
+      "to": "lampent",
+      "desc": "level 41+"
+    }
+  ],
+  "608": [
+    {
+      "to": "chandelure",
+      "desc": "use Dusk Stone"
+    }
+  ],
+  "610": [
+    {
+      "to": "fraxure",
+      "desc": "level 38+"
+    }
+  ],
+  "611": [
+    {
+      "to": "haxorus",
+      "desc": "level 48+"
+    }
+  ],
+  "613": [
+    {
+      "to": "beartic",
+      "desc": "level 37+"
+    }
+  ],
+  "616": [
+    {
+      "to": "accelgor",
+      "desc": "trade"
+    },
+    {
+      "to": "accelgor",
+      "desc": "use Link Cable, Karrablast in party"
+    }
+  ],
+  "619": [
+    {
+      "to": "mienshao",
+      "desc": "level 50+"
+    }
+  ],
+  "622": [
+    {
+      "to": "golurk",
+      "desc": "level 43+"
+    }
+  ],
+  "624": [
+    {
+      "to": "bisharp",
+      "desc": "level 52+"
+    }
+  ],
+  "625": [
+    {
+      "to": "kingambit",
+      "desc": "defeat Bisharp"
+    }
+  ],
+  "627": [
+    {
+      "to": "braviary",
+      "desc": "level 54+"
+    },
+    {
+      "to": "braviary",
+      "desc": "level 54+, in Rufflet Hisuibiome"
+    }
+  ],
+  "629": [
+    {
+      "to": "mandibuzz",
+      "desc": "level 54+"
+    }
+  ],
+  "633": [
+    {
+      "to": "zweilous",
+      "desc": "level 50+"
+    }
+  ],
+  "634": [
+    {
+      "to": "hydreigon",
+      "desc": "level 64+"
+    }
+  ],
+  "636": [
+    {
+      "to": "volcarona",
+      "desc": "level 59+"
+    }
+  ],
+  "650": [
+    {
+      "to": "quilladin",
+      "desc": "level 16+"
+    }
+  ],
+  "651": [
+    {
+      "to": "chesnaught",
+      "desc": "level 36+"
+    }
+  ],
+  "653": [
+    {
+      "to": "braixen",
+      "desc": "level 16+"
+    }
+  ],
+  "654": [
+    {
+      "to": "delphox",
+      "desc": "level 36+"
+    }
+  ],
+  "656": [
+    {
+      "to": "frogadier",
+      "desc": "level 16+"
+    }
+  ],
+  "657": [
+    {
+      "to": "greninja",
+      "desc": "level 36+"
+    }
+  ],
+  "659": [
+    {
+      "to": "diggersby",
+      "desc": "level 20+"
+    }
+  ],
+  "661": [
+    {
+      "to": "fletchinder",
+      "desc": "level 17+"
+    }
+  ],
+  "662": [
+    {
+      "to": "talonflame",
+      "desc": "level 35+"
+    }
+  ],
+  "664": [
+    {
+      "to": "spewpa",
+      "desc": "level 9+"
+    }
+  ],
+  "665": [
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Archipelago, specific biome, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Continental, specific biome, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Elegant, specific biome, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Fancy, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Garden, specific biome, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in High Plains, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Icy Snow, specific biome, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Jungle, specific biome, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Marine, specific biome, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Meadow, specific biome, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Monsoon, specific biome, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Ocean, specific biome, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Polar, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in River, specific biome, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Sandstorm, specific biome, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Savanna, specific biome, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Sun, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Tundra, specific biome, near structure"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Inferno"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Void"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, in Forsaken"
+    },
+    {
+      "to": "vivillon",
+      "desc": "level 12+, advancement"
+    }
+  ],
+  "667": [
+    {
+      "to": "pyroar",
+      "desc": "level 35+"
+    }
+  ],
+  "669": [
+    {
+      "to": "floette",
+      "desc": "level 19+"
+    }
+  ],
+  "670": [
+    {
+      "to": "florges",
+      "desc": "use Shiny Stone"
+    }
+  ],
+  "672": [
+    {
+      "to": "gogoat",
+      "desc": "level 32+"
+    }
+  ],
+  "674": [
+    {
+      "to": "pangoro",
+      "desc": "level 32+, Type=Dark in party"
+    }
+  ],
+  "677": [
+    {
+      "to": "meowstic",
+      "desc": "level 25+, gender=male"
+    },
+    {
+      "to": "meowstic",
+      "desc": "level 25+, gender=female"
+    }
+  ],
+  "679": [
+    {
+      "to": "doublade",
+      "desc": "level 35+"
+    }
+  ],
+  "680": [
+    {
+      "to": "aegislash",
+      "desc": "use Dusk Stone"
+    }
+  ],
+  "682": [
+    {
+      "to": "aromatisse",
+      "desc": "trade, holding Sachet"
+    }
+  ],
+  "684": [
+    {
+      "to": "slurpuff",
+      "desc": "trade, holding Whipped Dream"
+    }
+  ],
+  "686": [
+    {
+      "to": "malamar",
+      "desc": "level 30+, knows topsyturvy"
+    },
+    {
+      "to": "malamar",
+      "desc": "level 30+, nickname=Dinnerbone"
+    },
+    {
+      "to": "malamar",
+      "desc": "level 30+, nickname=Grumm"
+    }
+  ],
+  "688": [
+    {
+      "to": "barbaracle",
+      "desc": "level 39+"
+    }
+  ],
+  "690": [
+    {
+      "to": "dragalge",
+      "desc": "level 48+"
+    }
+  ],
+  "692": [
+    {
+      "to": "clawitzer",
+      "desc": "level 37+"
+    }
+  ],
+  "694": [
+    {
+      "to": "heliolisk",
+      "desc": "use Sun Stone"
+    }
+  ],
+  "696": [
+    {
+      "to": "tyrantrum",
+      "desc": "level 39+, during day"
+    }
+  ],
+  "698": [
+    {
+      "to": "aurorus",
+      "desc": "level 39+, during night"
+    }
+  ],
+  "704": [
+    {
+      "to": "sliggoo",
+      "desc": "level 40+"
+    },
+    {
+      "to": "sliggoo",
+      "desc": "level 40+, in Goomy Hisuibiome"
+    }
+  ],
+  "705": [
+    {
+      "to": "goodra",
+      "desc": "level 50+, raining"
+    }
+  ],
+  "708": [
+    {
+      "to": "trevenant",
+      "desc": "trade"
+    }
+  ],
+  "710": [
+    {
+      "to": "gourgeist",
+      "desc": "trade"
+    }
+  ],
+  "712": [
+    {
+      "to": "avalugg",
+      "desc": "level 37+"
+    },
+    {
+      "to": "avalugg",
+      "desc": "level 37+, in Bergmite Hisuibiome, specific biome [COBBLEVERSE-DP-v31.zip]"
+    }
+  ],
+  "714": [
+    {
+      "to": "noivern",
+      "desc": "level 48+"
+    }
+  ],
+  "722": [
+    {
+      "to": "dartrix",
+      "desc": "level 17+"
+    }
+  ],
+  "723": [
+    {
+      "to": "decidueye",
+      "desc": "level 34+"
+    },
+    {
+      "to": "decidueye",
+      "desc": "level 36+, in Dartrix Hisuibiome"
+    }
+  ],
+  "725": [
+    {
+      "to": "torracat",
+      "desc": "level 17+"
+    }
+  ],
+  "726": [
+    {
+      "to": "incineroar",
+      "desc": "level 34+"
+    }
+  ],
+  "728": [
+    {
+      "to": "brionne",
+      "desc": "level 17+"
+    }
+  ],
+  "729": [
+    {
+      "to": "primarina",
+      "desc": "level 34+"
+    }
+  ],
+  "731": [
+    {
+      "to": "trumbeak",
+      "desc": "level 14+"
+    }
+  ],
+  "732": [
+    {
+      "to": "toucannon",
+      "desc": "level 28+"
+    }
+  ],
+  "734": [
+    {
+      "to": "gumshoos",
+      "desc": "level 20+, during day"
+    }
+  ],
+  "736": [
+    {
+      "to": "charjabug",
+      "desc": "level 20+"
+    }
+  ],
+  "737": [
+    {
+      "to": "vikavolt",
+      "desc": "use Thunder Stone"
+    }
+  ],
+  "739": [
+    {
+      "to": "crabominable",
+      "desc": "use Ice Stone"
+    }
+  ],
+  "742": [
+    {
+      "to": "ribombee",
+      "desc": "level 25+"
+    }
+  ],
+  "744": [
+    {
+      "to": "lycanroc",
+      "desc": "level 25+, during day"
+    },
+    {
+      "to": "lycanroc",
+      "desc": "level 25+, during night"
+    }
+  ],
+  "747": [
+    {
+      "to": "toxapex",
+      "desc": "level 38+"
+    }
+  ],
+  "749": [
+    {
+      "to": "mudsdale",
+      "desc": "level 30+"
+    }
+  ],
+  "751": [
+    {
+      "to": "araquanid",
+      "desc": "level 22+"
+    }
+  ],
+  "753": [
+    {
+      "to": "lurantis",
+      "desc": "level 34+, during day"
+    }
+  ],
+  "755": [
+    {
+      "to": "shiinotic",
+      "desc": "level 24+"
+    }
+  ],
+  "757": [
+    {
+      "to": "salazzle",
+      "desc": "level 33+, gender=female"
+    }
+  ],
+  "759": [
+    {
+      "to": "bewear",
+      "desc": "level 27+"
+    }
+  ],
+  "761": [
+    {
+      "to": "steenee",
+      "desc": "level 18+"
+    }
+  ],
+  "762": [
+    {
+      "to": "tsareena",
+      "desc": "knows stomp"
+    }
+  ],
+  "767": [
+    {
+      "to": "golisopod",
+      "desc": "level 30+"
+    }
+  ],
+  "769": [
+    {
+      "to": "palossand",
+      "desc": "level 42+"
+    }
+  ],
+  "772": [
+    {
+      "to": "silvally",
+      "desc": "friendship 160+"
+    }
+  ],
+  "782": [
+    {
+      "to": "hakamoo",
+      "desc": "level 35+"
+    }
+  ],
+  "783": [
+    {
+      "to": "kommoo",
+      "desc": "level 45+"
+    }
+  ],
+  "789": [
+    {
+      "to": "cosmoem",
+      "desc": "level 43+"
+    }
+  ],
+  "790": [
+    {
+      "to": "solgaleo",
+      "desc": "level 53+, during day"
+    },
+    {
+      "to": "lunala",
+      "desc": "level 53+, during night"
+    }
+  ],
+  "803": [
+    {
+      "to": "naganadel",
+      "desc": "knows dragonpulse"
+    }
+  ],
+  "808": [
+    {
+      "to": "melmetal",
+      "desc": "holding Anvil, level 70+ [COBBLEVERSE-DP-v31.zip]"
+    }
+  ],
+  "810": [
+    {
+      "to": "thwackey",
+      "desc": "level 16+"
+    }
+  ],
+  "811": [
+    {
+      "to": "rillaboom",
+      "desc": "level 35+"
+    }
+  ],
+  "813": [
+    {
+      "to": "raboot",
+      "desc": "level 16+"
+    }
+  ],
+  "814": [
+    {
+      "to": "cinderace",
+      "desc": "level 35+"
+    }
+  ],
+  "816": [
+    {
+      "to": "drizzile",
+      "desc": "level 16+"
+    }
+  ],
+  "817": [
+    {
+      "to": "inteleon",
+      "desc": "level 35+"
+    }
+  ],
+  "819": [
+    {
+      "to": "greedent",
+      "desc": "level 24+"
+    }
+  ],
+  "821": [
+    {
+      "to": "corvisquire",
+      "desc": "level 18+"
+    }
+  ],
+  "822": [
+    {
+      "to": "corviknight",
+      "desc": "level 38+"
+    }
+  ],
+  "824": [
+    {
+      "to": "dottler",
+      "desc": "level 10+"
+    }
+  ],
+  "825": [
+    {
+      "to": "orbeetle",
+      "desc": "level 30+"
+    }
+  ],
+  "827": [
+    {
+      "to": "thievul",
+      "desc": "level 18+"
+    }
+  ],
+  "829": [
+    {
+      "to": "eldegoss",
+      "desc": "level 20+"
+    }
+  ],
+  "831": [
+    {
+      "to": "dubwool",
+      "desc": "level 24+"
+    }
+  ],
+  "833": [
+    {
+      "to": "drednaw",
+      "desc": "level 22+"
+    }
+  ],
+  "835": [
+    {
+      "to": "boltund",
+      "desc": "level 25+"
+    }
+  ],
+  "837": [
+    {
+      "to": "carkol",
+      "desc": "level 18+"
+    }
+  ],
+  "838": [
+    {
+      "to": "coalossal",
+      "desc": "level 34+"
+    }
+  ],
+  "840": [
+    {
+      "to": "flapple",
+      "desc": "use Tart Apple"
+    },
+    {
+      "to": "appletun",
+      "desc": "use Sweet Apple"
+    },
+    {
+      "to": "dipplin",
+      "desc": "use Syrupy Apple"
+    }
+  ],
+  "843": [
+    {
+      "to": "sandaconda",
+      "desc": "level 36+"
+    }
+  ],
+  "846": [
+    {
+      "to": "barraskewda",
+      "desc": "level 26+"
+    }
+  ],
+  "848": [
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=hardy"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=brave"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=adamant"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=naughty"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=docile"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=impish"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=lax"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=hasty"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=jolly"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=naive"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=rash"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=sassy"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=quirky"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=lonely"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=bold"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=relaxed"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=timid"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=serious"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=modest"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=mild"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=quiet"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=bashful"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=calm"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=gentle"
+    },
+    {
+      "to": "toxtricity",
+      "desc": "level 30+, toxel nature=careful"
+    }
+  ],
+  "850": [
+    {
+      "to": "centiskorch",
+      "desc": "level 28+"
+    }
+  ],
+  "852": [
+    {
+      "to": "grapploct",
+      "desc": "knows taunt"
+    }
+  ],
+  "854": [
+    {
+      "to": "polteageist",
+      "desc": "use Cracked Pot"
+    }
+  ],
+  "856": [
+    {
+      "to": "hattrem",
+      "desc": "level 32+"
+    }
+  ],
+  "857": [
+    {
+      "to": "hatterene",
+      "desc": "level 42+"
+    }
+  ],
+  "859": [
+    {
+      "to": "morgrem",
+      "desc": "level 32+"
+    }
+  ],
+  "860": [
+    {
+      "to": "grimmsnarl",
+      "desc": "level 42+"
+    }
+  ],
+  "868": [
+    {
+      "to": "alcremie",
+      "desc": "holding Strawberry Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Love Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Berry Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Clover Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Flower Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Star Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Ribbon Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Strawberry Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Love Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Berry Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Clover Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Flower Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Star Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Ribbon Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Strawberry Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Love Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Berry Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Clover Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Flower Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Star Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Ribbon Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Strawberry Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Love Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Berry Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Clover Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Flower Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Star Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Ribbon Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Strawberry Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Love Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Berry Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Clover Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Flower Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Star Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Ribbon Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Strawberry Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Love Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Berry Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Clover Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Flower Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Star Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Ribbon Sweet, during night"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Strawberry Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Love Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Berry Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Clover Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Flower Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Star Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Ribbon Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Strawberry Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Love Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Berry Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Clover Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Flower Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Star Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Ribbon Sweet, during day"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Strawberry Sweet, during dusk"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Love Sweet, during dusk"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Berry Sweet, during dusk"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Clover Sweet, during dusk"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Flower Sweet, during dusk"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Star Sweet, during dusk"
+    },
+    {
+      "to": "alcremie",
+      "desc": "holding Ribbon Sweet, during dusk"
+    }
+  ],
+  "872": [
+    {
+      "to": "frosmoth",
+      "desc": "friendship 160+, during night"
+    }
+  ],
+  "878": [
+    {
+      "to": "copperajah",
+      "desc": "level 34+"
+    }
+  ],
+  "884": [
+    {
+      "to": "archaludon",
+      "desc": "use Metal Alloy"
+    }
+  ],
+  "885": [
+    {
+      "to": "drakloak",
+      "desc": "level 50+"
+    }
+  ],
+  "886": [
+    {
+      "to": "dragapult",
+      "desc": "level 60+"
+    }
+  ],
+  "891": [
+    {
+      "to": "urshifu",
+      "desc": "use Scroll of Darkness"
+    },
+    {
+      "to": "urshifu",
+      "desc": "use Scroll of Waters"
+    }
+  ],
+  "906": [
+    {
+      "to": "floragato",
+      "desc": "level 16+"
+    }
+  ],
+  "907": [
+    {
+      "to": "meowscarada",
+      "desc": "level 36+"
+    }
+  ],
+  "909": [
+    {
+      "to": "crocalor",
+      "desc": "level 16+"
+    }
+  ],
+  "910": [
+    {
+      "to": "skeledirge",
+      "desc": "level 36+"
+    }
+  ],
+  "912": [
+    {
+      "to": "quaxwell",
+      "desc": "level 16+"
+    }
+  ],
+  "913": [
+    {
+      "to": "quaquaval",
+      "desc": "level 36+"
+    }
+  ],
+  "915": [
+    {
+      "to": "oinkologne",
+      "desc": "level 18+, gender=male"
+    },
+    {
+      "to": "oinkologne",
+      "desc": "level 18+, gender=female"
+    }
+  ],
+  "917": [
+    {
+      "to": "spidops",
+      "desc": "level 15+"
+    }
+  ],
+  "919": [
+    {
+      "to": "lokix",
+      "desc": "level 24+"
+    }
+  ],
+  "921": [
+    {
+      "to": "pawmo",
+      "desc": "level 18+"
+    }
+  ],
+  "922": [
+    {
+      "to": "pawmot",
+      "desc": "travel 1000 blocks"
+    }
+  ],
+  "924": [
+    {
+      "to": "maushold",
+      "desc": "level 25+"
+    }
+  ],
+  "926": [
+    {
+      "to": "dachsbun",
+      "desc": "level 26+"
+    }
+  ],
+  "928": [
+    {
+      "to": "dolliv",
+      "desc": "level 25+"
+    }
+  ],
+  "929": [
+    {
+      "to": "arboliva",
+      "desc": "level 35+"
+    }
+  ],
+  "932": [
+    {
+      "to": "naclstack",
+      "desc": "level 24+"
+    }
+  ],
+  "933": [
+    {
+      "to": "garganacl",
+      "desc": "level 38+"
+    }
+  ],
+  "935": [
+    {
+      "to": "armarouge",
+      "desc": "use Auspicious Armor"
+    },
+    {
+      "to": "ceruledge",
+      "desc": "use Malicious Armor"
+    }
+  ],
+  "938": [
+    {
+      "to": "bellibolt",
+      "desc": "use Thunder Stone"
+    }
+  ],
+  "940": [
+    {
+      "to": "kilowattrel",
+      "desc": "level 25+"
+    }
+  ],
+  "942": [
+    {
+      "to": "mabosstiff",
+      "desc": "level 30+"
+    }
+  ],
+  "944": [
+    {
+      "to": "grafaiai",
+      "desc": "level 28+"
+    }
+  ],
+  "946": [
+    {
+      "to": "brambleghast",
+      "desc": "travel 1000 blocks"
+    }
+  ],
+  "948": [
+    {
+      "to": "toedscruel",
+      "desc": "level 30+"
+    }
+  ],
+  "951": [
+    {
+      "to": "scovillain",
+      "desc": "use Fire Stone"
+    }
+  ],
+  "953": [
+    {
+      "to": "rabsca",
+      "desc": "travel 1000 blocks"
+    }
+  ],
+  "955": [
+    {
+      "to": "espathra",
+      "desc": "level 35+"
+    }
+  ],
+  "957": [
+    {
+      "to": "tinkatuff",
+      "desc": "level 24+"
+    }
+  ],
+  "958": [
+    {
+      "to": "tinkaton",
+      "desc": "level 38+"
+    }
+  ],
+  "960": [
+    {
+      "to": "wugtrio",
+      "desc": "level 26+"
+    }
+  ],
+  "963": [
+    {
+      "to": "palafin",
+      "desc": "level 38+"
+    }
+  ],
+  "965": [
+    {
+      "to": "revavroom",
+      "desc": "level 40+"
+    }
+  ],
+  "969": [
+    {
+      "to": "glimmora",
+      "desc": "level 35+"
+    }
+  ],
+  "971": [
+    {
+      "to": "houndstone",
+      "desc": "level 30+, during night"
+    }
+  ],
+  "974": [
+    {
+      "to": "cetitan",
+      "desc": "use Ice Stone"
+    }
+  ],
+  "996": [
+    {
+      "to": "arctibax",
+      "desc": "level 35+"
+    }
+  ],
+  "997": [
+    {
+      "to": "baxcalibur",
+      "desc": "level 54+"
+    }
+  ],
+  "999": [
+    {
+      "to": "gholdengo",
+      "desc": "gimmighoul gimmighoul coins=999"
+    },
+    {
+      "to": "gholdengo",
+      "desc": "gimmighoul gimmighoul coins=999, property range"
+    },
+    {
+      "to": "gholdengo",
+      "desc": "gimmighoul gimmighoul coins=999, property range"
+    },
+    {
+      "to": "gholdengo",
+      "desc": "gimmighoul gimmighoul coins=999, property range"
+    },
+    {
+      "to": "gholdengo",
+      "desc": "gimmighoul gimmighoul coins=999, property range"
+    },
+    {
+      "to": "gholdengo",
+      "desc": "gimmighoul gimmighoul coins=999, property range"
+    },
+    {
+      "to": "gholdengo",
+      "desc": "gimmighoul gimmighoul coins=999, property range"
+    },
+    {
+      "to": "gholdengo",
+      "desc": "gimmighoul gimmighoul coins=999, property range"
+    },
+    {
+      "to": "gholdengo",
+      "desc": "gimmighoul gimmighoul coins=999, gimmighoul gimmighoul netherite=256"
+    }
+  ],
+  "1011": [
+    {
+      "to": "hydrapple",
+      "desc": "knows dragoncheer"
+    }
+  ],
+  "1012": [
+    {
+      "to": "sinistcha",
+      "desc": "use Unremarkable Teacup"
+    }
+  ]
+}
