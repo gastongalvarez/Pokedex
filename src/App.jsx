@@ -3,6 +3,7 @@ import pokemons from "./data/pokemon.json";
 import PokeBall from "./components/PokeBall";
 import PokemonCard from "./components/PokemonCard";
 import SparkleIcon from "./components/SparkleIcon";
+import TypeFilter from "./components/TypeFilter";
 import "./App.css";
 import { SPANISH_NAMES, LEGENDARY_IDS } from "./data/typeChart";
 
@@ -45,31 +46,56 @@ export default function Pokedex() {
   const [shiny, setShiny] = useLocalStorage("pokedex_shiny", {});
   const loaderRef = useRef(null);
 
-  const baseList = activeFilter === "caught"    ? pokemons.filter(p => caught[p.id])
-                 : activeFilter === "shiny"     ? pokemons.filter(p => shiny[p.id])
-                 : activeFilter === "remaining" ? pokemons.filter(p => !caught[p.id])
-                 : activeFilter === "legendary" ? pokemons.filter(p => isLegendary(p.id))
-                 : null;
+  // Estado nuevo
+  const [selectedTypes, setSelectedTypes] = useState(new Set());
+  const [typeMode, setTypeMode] = useState("all"); // "all" | "any"
 
-  const filtered = search.trim()
-    ? (baseList ?? pokemons).filter(p => {
-        const spanishName = getSpanishName(p.id);
-        return (
-          p.name.includes(search.toLowerCase()) ||
-          String(p.id).includes(search.trim()) ||
-          (spanishName && spanishName.toLowerCase().includes(search.toLowerCase()))
-        );
-      })
-    : baseList;
+  const toggleType = (type) =>
+    setSelectedTypes((prev) => {
+      const next = new Set(prev);
+      next.has(type) ? next.delete(type) : next.add(type);
+      return next;
+  });
 
-  const visibleList = filtered ?? pokemons.slice(0, displayCount);
+  // Reemplaza baseList + filtered por un solo pipeline
+// Normaliza: minúsculas y sin tildes ("Ferropúas" matchea con "ferropuas")
+const normalize = (s) =>
+  s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+const q = normalize(search.trim());
+const hasFilters = !!activeFilter || !!q || selectedTypes.size > 0;
+
+const filteredList = hasFilters
+  ? pokemons.filter((p) => {
+      if (activeFilter === "caught" && !caught[p.id]) return false;
+      if (activeFilter === "shiny" && !shiny[p.id]) return false;
+      if (activeFilter === "remaining" && caught[p.id]) return false;
+      if (activeFilter === "legendary" && !isLegendary(p.id)) return false;
+      if (selectedTypes.size > 0) {
+        const types = [...selectedTypes];
+        const ok = typeMode === "all"
+          ? types.every((t) => p.types.includes(t))
+          : types.some((t) => p.types.includes(t));
+        if (!ok) return false;
+      }
+      if (!q) return true;
+const es = getSpanishName(p.id);
+return (
+  p.name.includes(q) ||
+  String(p.id).includes(q) ||
+  (es && normalize(es).includes(q))
+);
+    })
+  : null;
+
+  const visibleList = filteredList ?? pokemons.slice(0, displayCount);
+  const isScrolling = !hasFilters; // reemplaza tu isScrolling actual
 
   const toggleFilter = (name) => {
     setActiveFilter(prev => prev === name ? null : name);
     setSearch("");
   };
 
-  const isScrolling = !search.trim() && !activeFilter;
   useEffect(() => {
     if (!isScrolling || !loaderRef.current) return;
     const obs = new IntersectionObserver(([entry]) => {
@@ -149,6 +175,13 @@ export default function Pokedex() {
               onChange={e => setSearch(e.target.value)}
             />
           </div>
+          <TypeFilter
+            selected={selectedTypes}
+            onToggle={toggleType}
+            onClear={() => setSelectedTypes(new Set())}
+            mode={typeMode}
+            onModeChange={setTypeMode}
+          />
         </div>
       </div>
 
